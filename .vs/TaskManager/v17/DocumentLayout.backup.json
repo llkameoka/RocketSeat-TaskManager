@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\RocketSeat\\TaskManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2ADC0D37-9223-49E3-85F8-23DE9A276AC0}|TaskManager.API\\TaskManager.API.csproj|c:\\rocketseat\\taskmanager\\taskmanager.api\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ADC0D37-9223-49E3-85F8-23DE9A276AC0}|TaskManager.API\\TaskManager.API.csproj|solutionrelative:taskmanager.api\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{091529DA-91C9-41BC-AD49-3540E7884199}|TaskManager.Communication\\TaskManager.Communication.csproj|c:\\rocketseat\\taskmanager\\taskmanager.communication\\responses\\responsetaskjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{091529DA-91C9-41BC-AD49-3540E7884199}|TaskManager.Communication\\TaskManager.Communication.csproj|solutionrelative:taskmanager.communication\\responses\\responsetaskjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C2ADB45-BB26-4125-8BDF-7CA137435BAD}|TaskManager.Application\\TaskManager.Application.csproj|c:\\rocketseat\\taskmanager\\taskmanager.application\\usecases\\task\\delete\\deletebyidusescase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2ADB45-BB26-4125-8BDF-7CA137435BAD}|TaskManager.Application\\TaskManager.Application.csproj|solutionrelative:taskmanager.application\\usecases\\task\\delete\\deletebyidusescase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C2ADB45-BB26-4125-8BDF-7CA137435BAD}|TaskManager.Application\\TaskManager.Application.csproj|c:\\rocketseat\\taskmanager\\taskmanager.application\\usecases\\task\\getbyid\\getbyidtaskusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2ADB45-BB26-4125-8BDF-7CA137435BAD}|TaskManager.Application\\TaskManager.Application.csproj|solutionrelative:taskmanager.application\\usecases\\task\\getbyid\\getbyidtaskusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{091529DA-91C9-41BC-AD49-3540E7884199}|TaskManager.Communication\\TaskManager.Communication.csproj|c:\\rocketseat\\taskmanager\\taskmanager.communication\\requests\\requesttaskjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{091529DA-91C9-41BC-AD49-3540E7884199}|TaskManager.Communication\\TaskManager.Communication.csproj|solutionrelative:taskmanager.communication\\requests\\requesttaskjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeleteByIdUsesCase.cs",
+              "DocumentMoniker": "C:\\RocketSeat\\TaskManager\\TaskManager.Application\\UseCases\\Task\\Delete\\DeleteByIdUsesCase.cs",
+              "RelativeDocumentMoniker": "TaskManager.Application\\UseCases\\Task\\Delete\\DeleteByIdUsesCase.cs",
+              "ToolTip": "C:\\RocketSeat\\TaskManager\\TaskManager.Application\\UseCases\\Task\\Delete\\DeleteByIdUsesCase.cs",
+              "RelativeToolTip": "TaskManager.Application\\UseCases\\Task\\Delete\\DeleteByIdUsesCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:31:54.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetByIdTaskUseCase.cs",
+              "DocumentMoniker": "C:\\RocketSeat\\TaskManager\\TaskManager.Application\\UseCases\\Task\\GetById\\GetByIdTaskUseCase.cs",
+              "RelativeDocumentMoniker": "TaskManager.Application\\UseCases\\Task\\GetById\\GetByIdTaskUseCase.cs",
+              "ToolTip": "C:\\RocketSeat\\TaskManager\\TaskManager.Application\\UseCases\\Task\\GetById\\GetByIdTaskUseCase.cs",
+              "RelativeToolTip": "TaskManager.Application\\UseCases\\Task\\GetById\\GetByIdTaskUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:21:07.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResponseTaskJson.cs",
+              "DocumentMoniker": "C:\\RocketSeat\\TaskManager\\TaskManager.Communication\\Responses\\ResponseTaskJson.cs",
+              "RelativeDocumentMoniker": "TaskManager.Communication\\Responses\\ResponseTaskJson.cs",
+              "ToolTip": "C:\\RocketSeat\\TaskManager\\TaskManager.Communication\\Responses\\ResponseTaskJson.cs",
+              "RelativeToolTip": "TaskManager.Communication\\Responses\\ResponseTaskJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:30:03.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RequestTaskJson.cs",
+              "DocumentMoniker": "C:\\RocketSeat\\TaskManager\\TaskManager.Communication\\Requests\\RequestTaskJson.cs",
+              "RelativeDocumentMoniker": "TaskManager.Communication\\Requests\\RequestTaskJson.cs",
+              "ToolTip": "C:\\RocketSeat\\TaskManager\\TaskManager.Communication\\Requests\\RequestTaskJson.cs",
+              "RelativeToolTip": "TaskManager.Communication\\Requests\\RequestTaskJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:15:57.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\RocketSeat\\TaskManager\\TaskManager.API\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "TaskManager.API\\Controllers\\TaskController.cs",
+              "ToolTip": "C:\\RocketSeat\\TaskManager\\TaskManager.API\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "TaskManager.API\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwDYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:12:14.344Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

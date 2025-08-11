@@ -1,0 +1,15 @@
+C:\RocketSeat\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Application.deps.json
+C:\RocketSeat\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Application.dll
+C:\RocketSeat\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Application.pdb
+C:\RocketSeat\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Communication.dll
+C:\RocketSeat\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Communication.pdb
+C:\RocketSeat\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.csproj.AssemblyReference.cache
+C:\RocketSeat\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\RocketSeat\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.AssemblyInfoInputs.cache
+C:\RocketSeat\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.AssemblyInfo.cs
+C:\RocketSeat\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.csproj.CoreCompileInputs.cache
+C:\RocketSeat\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskMana.898BD9DB.Up2Date
+C:\RocketSeat\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.dll
+C:\RocketSeat\TaskManager\TaskManager.Application\obj\Debug\net8.0\refint\TaskManager.Application.dll
+C:\RocketSeat\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.pdb
+C:\RocketSeat\TaskManager\TaskManager.Application\obj\Debug\net8.0\ref\TaskManager.Application.dll
